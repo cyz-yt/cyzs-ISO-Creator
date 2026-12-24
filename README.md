@@ -47,6 +47,10 @@ Windows may say "Windows protected your PC" because the installer is not code-si
 
 Needs Windows 7 SP1 or newer with .NET Framework 4.7.2 (already there on Windows 10 and 11). Burning needs a CD/DVD burner.
 
+## Privacy
+
+cyz's ISO Creator has no account, no ads and no tracking. The only thing it sends online is the update check - details and how to turn it off are in [PRIVACY.md](PRIVACY.md).
+
 ## More from the same author
 
 - [OrkaPlayer](https://github.com/cyz-yt/OrkaPlayer): a media player with lyrics that sing along, karaoke, radio, TV and podcasts.

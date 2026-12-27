@@ -8,7 +8,7 @@ Handy when a virtual machine has no VMware Tools, no shared folders and no netwo
 
 **[Download the latest version](https://github.com/cyz-yt/cyzs-ISO-Creator/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/isocreator.php)
 
-Current version: **1.2**
+Current version: **1.3**
 
 ## What it does
 
@@ -16,9 +16,9 @@ Current version: **1.2**
 - **Bootable discs (BIOS and UEFI).** The boot files of Windows and most Linux discs are found in the folder by themselves, or you pick them by hand. A plain `EFI` folder with `BOOTX64.EFI` is enough too - the UEFI image is built for you. Linux boots from such a disc through UEFI.
 - **Long file names and Polish letters stay as they are.** No `DOKUME~1.DOC`.
 - **Files over 2 GB?** The ISO switches to UDF by itself - the summary tells you before you start.
-- **Light or dark.** The same as Windows at first - pick the one you like in Settings.
+- **Light or dark.** The same as Windows at first - pick the one you like in Settings. Windows fade in, pages slide in and buttons light up softly - all of it stops when animations are off in Windows.
 - **8 languages:** English, Polish, German, Spanish, French, Italian, Portuguese and Ukrainian - Windows language by default.
-- **Updates, and nothing else online.** At start it reads a small version file on the website. A new version comes only from this GitHub page, only runs when its SHA-256 matches, installs quietly in the background and starts ISO Creator again. Turn the check off in Settings. No reports, no accounts. It uses the ISO maker that's built into Windows (IMAPI2), so there's nothing extra inside.
+- **Updates, and nothing else online.** At start it reads a small version file on the website. A new version comes only from this GitHub page, only runs when its SHA-256 matches, installs quietly in the background and starts ISO Creator again (or opens the normal setup, if you untick that in Settings). When other programs of the family on the computer have a new version too, one window updates them all. Turn the check off in Settings. No reports, no accounts. It uses the ISO maker that's built into Windows (IMAPI2), so there's nothing extra inside.
 - Cancel any time - the half-made ISO is removed.
 
 ## How it works
@@ -41,7 +41,7 @@ Current version: **1.2**
 
 ## Installing
 
-Download `IsoCreator-1.2-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-ISO-Creator/releases/latest) and run it. It installs for you only, no admin needed (or for everyone, if you pick that). Setup can also install OrkaPlayer, OrkaNote and OrkaPaint for you.
+Download `IsoCreator-1.3-setup.exe` from [Releases](https://github.com/cyz-yt/cyzs-ISO-Creator/releases/latest) and run it. It installs for you only, no admin needed (or for everyone, if you pick that). Setup can also install OrkaPlayer, OrkaNote and OrkaPaint for you.
 
 Windows may say "Windows protected your PC" because the installer is not code-signed - click **More info**, then **Run anyway**.
 
